@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T11:31:11.767518Z",
+  "generated": "2026-11-29T22:28:17.368141Z",
   "scores": {
     "AAPL": {
       "overall": 5.4,
@@ -50,11 +50,11 @@
       "drawdown": -36.8
     },
     "META": {
-      "overall": 6.2,
+      "overall": 6.3,
       "quality": 6.9,
-      "valuation": 5.4,
+      "valuation": 5.5,
       "status": "Solid",
-      "peNow": 21.458889,
+      "peNow": 20.750908,
       "drawdown": -20.1
     },
     "TSLA": {
@@ -164,9 +164,9 @@
     "COST": {
       "overall": 4.6,
       "quality": 6.0,
-      "valuation": 3.0,
+      "valuation": 2.9,
       "status": "Overvalued",
-      "peNow": 52.35146,
+      "peNow": 52.881023,
       "drawdown": 0.0
     },
     "KO": {
@@ -182,7 +182,7 @@
       "quality": 7.5,
       "valuation": 4.8,
       "status": "Solid",
-      "peNow": 121.24648,
+      "peNow": 115.55033,
       "drawdown": -17.6
     },
     "CVX": {
@@ -198,7 +198,7 @@
       "quality": 5.2,
       "valuation": 3.9,
       "status": "Overvalued",
-      "peNow": 26.072397,
+      "peNow": 26.033133,
       "drawdown": -0.2
     },
     "CSCO": {
@@ -222,15 +222,15 @@
       "quality": 5.6,
       "valuation": 3.7,
       "status": "Overvalued",
-      "peNow": 141.32,
+      "peNow": 142.74748,
       "drawdown": -9.1
     },
     "BAC": {
-      "overall": 5.1,
+      "overall": 5.0,
       "quality": 5.5,
-      "valuation": 4.7,
-      "status": "Neutral",
-      "peNow": 11.573113,
+      "valuation": 4.5,
+      "status": "Overvalued",
+      "peNow": 11.711217,
       "drawdown": -23.9
     },
     "GE": {
@@ -284,9 +284,9 @@
     "RTX": {
       "overall": 3.9,
       "quality": 3.6,
-      "valuation": 3.8,
+      "valuation": 3.7,
       "status": "Overvalued",
-      "peNow": 31.909967,
+      "peNow": 32.27317,
       "drawdown": -11.6
     },
     "MS": {
@@ -298,9 +298,9 @@
       "drawdown": -24.4
     },
     "TXN": {
-      "overall": 4.8,
+      "overall": 4.7,
       "quality": 5.1,
-      "valuation": 4.3,
+      "valuation": 4.2,
       "status": "Overvalued",
       "peNow": 35.05597,
       "drawdown": -14.3
@@ -330,11 +330,11 @@
       "drawdown": -54.5
     },
     "WFC": {
-      "overall": 4.9,
+      "overall": 5.1,
       "quality": 5.2,
-      "valuation": 4.7,
+      "valuation": 5.0,
       "status": "Neutral",
-      "peNow": 11.605077,
+      "peNow": 11.411927,
       "drawdown": -12.7
     },
     "LRCX": {
@@ -348,9 +348,9 @@
     "GS": {
       "overall": 5.9,
       "quality": 5.4,
-      "valuation": 6.3,
+      "valuation": 6.1,
       "status": "Neutral",
-      "peNow": 11.517001,
+      "peNow": 11.687562,
       "drawdown": -29.1
     },
     "ANET": {
@@ -388,9 +388,9 @@
     "KLAC": {
       "overall": 4.0,
       "quality": 3.9,
-      "valuation": 5.4,
+      "valuation": 5.9,
       "status": "Overvalued",
-      "peNow": 35.303257,
+      "peNow": 30.688452,
       "drawdown": -53.2
     },
     "SNDK": {
@@ -454,7 +454,7 @@
       "quality": 5.6,
       "valuation": 3.7,
       "status": "Overvalued",
-      "peNow": 26.876038,
+      "peNow": 26.938923,
       "drawdown": -35.7
     },
     "LONN": {
@@ -518,7 +518,7 @@
       "quality": 7.1,
       "valuation": 2.7,
       "status": "Solid",
-      "peNow": 30.762886,
+      "peNow": 30.511248,
       "drawdown": -4.4
     },
     "ALC": {
@@ -547,7 +547,7 @@
     },
     "KNIN": {
       "overall": 4.8,
-      "quality": 5.9,
+      "quality": 5.8,
       "valuation": 3.5,
       "status": "Overvalued",
       "peNow": 26.97561,
@@ -606,7 +606,7 @@
       "quality": 7.7,
       "valuation": 7.8,
       "status": "Outlier",
-      "peNow": 14.65085,
+      "peNow": 14.292576,
       "drawdown": -51.7
     },
     "VACN": {
@@ -782,7 +782,7 @@
       "quality": 5.4,
       "valuation": 2.5,
       "status": "Overvalued",
-      "peNow": 40.57895,
+      "peNow": 39.137054,
       "drawdown": -46.3
     },
     "ROG": {
