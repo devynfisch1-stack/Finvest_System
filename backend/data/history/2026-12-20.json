@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T09:00:17.873414Z",
+  "generated": "2026-12-20T19:46:58.500663Z",
   "scores": {
     "AAPL": {
       "overall": 5.5,
@@ -298,11 +298,11 @@
       "drawdown": -8.8
     },
     "RTX": {
-      "overall": 3.8,
+      "overall": 3.9,
       "quality": 3.6,
-      "valuation": 3.6,
+      "valuation": 3.7,
       "status": "Overvalued",
-      "peNow": 32.796745,
+      "peNow": 31.965134,
       "drawdown": -10.2
     },
     "MS": {
@@ -398,7 +398,7 @@
       "quality": 7.3,
       "valuation": 7.6,
       "status": "Outlier",
-      "peNow": 5.902813,
+      "peNow": 6.175251,
       "drawdown": -68.4
     },
     "NOVN": {
