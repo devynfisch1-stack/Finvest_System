@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T08:54:05.185872Z",
+  "generated": "2026-12-20T09:00:17.873414Z",
   "regions": {
     "US": [
       {
@@ -532,7 +532,7 @@
         "marketCap": 1554738315264.0,
         "price": 393.3299865722656,
         "drawdown": -19.7,
-        "peNow": 437.03333,
+        "peNow": 414.03156,
         "peHist": 179.7,
         "peHist3y": 185.7,
         "peHist6y": 159.9,
@@ -542,14 +542,14 @@
         "evHist3y": null,
         "evHist6y": null,
         "evHist10y": null,
-        "impliedGrowth": 386,
+        "impliedGrowth": 365,
         "realistic": false,
         "events": [],
         "governance_note": null,
         "quality": 4.6,
-        "valuation": 2.8,
+        "valuation": 2.9,
         "dislocation": 5.0,
-        "overall": 3.9,
+        "overall": 4.0,
         "status": "Overvalued",
         "signal": false,
         "verdict": "Juengste Bewegung fundamental gestuetzt.",
@@ -572,7 +572,7 @@
           "piotroski": 7.0
         },
         "valuation_sub": {
-          "pe_vs_hist": 1.6,
+          "pe_vs_hist": 2.0,
           "pe_vs_sector": 4.0,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
@@ -580,9 +580,9 @@
           "margin_of_safety": 1
         },
         "projection": {
-          "annual": 4.6,
+          "annual": 4.7,
           "base3": 15,
-          "low3": -13,
+          "low3": -12,
           "high3": 47,
           "prob": 34
         }
@@ -727,7 +727,7 @@
         "marketCap": 964311252992.0,
         "price": 121.77999877929688,
         "drawdown": -8.9,
-        "peNow": 46.30418,
+        "peNow": 44.123188,
         "peHist": 38.5,
         "peHist3y": 39.3,
         "peHist6y": 37.8,
@@ -737,14 +737,14 @@
         "evHist3y": null,
         "evHist6y": null,
         "evHist10y": null,
-        "impliedGrowth": 34,
+        "impliedGrowth": 33,
         "realistic": false,
         "events": [],
         "governance_note": null,
         "quality": 5.2,
-        "valuation": 2.8,
+        "valuation": 3.1,
         "dislocation": 5.0,
-        "overall": 4.2,
+        "overall": 4.3,
         "status": "Overvalued",
         "signal": false,
         "verdict": "Juengste Bewegung fundamental gestuetzt.",
@@ -767,7 +767,7 @@
           "piotroski": 7.8
         },
         "valuation_sub": {
-          "pe_vs_hist": 1.4,
+          "pe_vs_hist": 2.6,
           "pe_vs_sector": 4.6,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
@@ -775,11 +775,11 @@
           "margin_of_safety": 1
         },
         "projection": {
-          "annual": 5.4,
-          "base3": 17,
-          "low3": -10,
-          "high3": 50,
-          "prob": 36
+          "annual": 5.8,
+          "base3": 19,
+          "low3": -9,
+          "high3": 51,
+          "prob": 37
         }
       },
       {
@@ -789,14 +789,14 @@
         "sector": "Semiconductors",
         "region": "US",
         "isFin": false,
-        "marketCap": 915176947712.0,
+        "marketCap": 911726346240.0,
         "price": 806.3699951171875,
         "drawdown": -33.5,
         "peNow": 7.755795,
-        "peHist": 52.9,
-        "peHist3y": 60.4,
-        "peHist6y": 60.4,
-        "peHist10y": 60.4,
+        "peHist": 52.7,
+        "peHist3y": 60.2,
+        "peHist6y": 60.2,
+        "peHist10y": 60.2,
         "evNow": null,
         "evHist": null,
         "evHist3y": null,
@@ -987,7 +987,7 @@
         "marketCap": 798311514112.0,
         "price": 428.2099914550781,
         "drawdown": -2.6,
-        "peNow": 34.757305,
+        "peNow": 34.39438,
         "peHist": 25.7,
         "peHist3y": 26.3,
         "peHist6y": 25.5,
@@ -1031,11 +1031,11 @@
           "pe_vs_sector": 2.0,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
-          "reverse_dcf": 2.2,
+          "reverse_dcf": 2.3,
           "margin_of_safety": null
         },
         "projection": {
-          "annual": 7.1,
+          "annual": 7.2,
           "base3": 23,
           "low3": -5,
           "high3": 57,
@@ -1377,7 +1377,7 @@
         "marketCap": 492163956736.0,
         "price": 204.25999450683594,
         "drawdown": -2.3,
-        "peNow": 134.38158,
+        "peNow": 137.08725,
         "peHist": 172.1,
         "peHist3y": 169.4,
         "peHist6y": 169.4,
@@ -1387,14 +1387,14 @@
         "evHist3y": null,
         "evHist6y": null,
         "evHist10y": null,
-        "impliedGrowth": 114,
+        "impliedGrowth": 116,
         "realistic": false,
         "events": [],
         "governance_note": null,
         "quality": 7.4,
         "valuation": 4.6,
         "dislocation": 6.5,
-        "overall": 6.2,
+        "overall": 6.1,
         "status": "Solid",
         "signal": false,
         "verdict": "Juengste Bewegung fundamental gestuetzt.",
@@ -1417,7 +1417,7 @@
           "piotroski": 9.0
         },
         "valuation_sub": {
-          "pe_vs_hist": 9.2,
+          "pe_vs_hist": 8.9,
           "pe_vs_sector": 3.0,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
@@ -1425,10 +1425,10 @@
           "margin_of_safety": 1
         },
         "projection": {
-          "annual": 11.7,
+          "annual": 11.6,
           "base3": 39,
           "low3": 8,
-          "high3": 76,
+          "high3": 75,
           "prob": 51
         }
       },
@@ -1743,7 +1743,7 @@
         },
         "valuation_sub": {
           "pe_vs_hist": 5.8,
-          "pe_vs_sector": 8.5,
+          "pe_vs_sector": 8.7,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
           "reverse_dcf": 4.1,
@@ -1897,7 +1897,7 @@
         "marketCap": 335322742784.0,
         "price": 136.02000427246094,
         "drawdown": -12.0,
-        "peNow": 137.39394,
+        "peNow": 136.02,
         "peHist": 159.3,
         "peHist3y": 228.0,
         "peHist6y": 174.4,
@@ -1907,7 +1907,7 @@
         "evHist3y": null,
         "evHist6y": null,
         "evHist10y": null,
-        "impliedGrowth": 116,
+        "impliedGrowth": 115,
         "realistic": false,
         "events": [],
         "governance_note": null,
@@ -1962,7 +1962,7 @@
         "marketCap": 331486527488.0,
         "price": 332.20001220703125,
         "drawdown": -18.8,
-        "peNow": 23.069447,
+        "peNow": 23.31228,
         "peHist": 22.2,
         "peHist3y": 23.5,
         "peHist6y": 21.8,
@@ -1977,7 +1977,7 @@
         "events": [],
         "governance_note": null,
         "quality": 5.8,
-        "valuation": 5.0,
+        "valuation": 4.9,
         "dislocation": 5.0,
         "overall": 5.3,
         "status": "Neutral",
@@ -2002,7 +2002,7 @@
           "piotroski": 5.5
         },
         "valuation_sub": {
-          "pe_vs_hist": 4.9,
+          "pe_vs_hist": 4.7,
           "pe_vs_sector": 7.0,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
@@ -2010,10 +2010,10 @@
           "margin_of_safety": null
         },
         "projection": {
-          "annual": 9.1,
+          "annual": 9.0,
           "base3": 30,
           "low3": 0,
-          "high3": 65,
+          "high3": 64,
           "prob": 45
         }
       },
@@ -2027,7 +2027,7 @@
         "marketCap": 321273757696.0,
         "price": 46.560001373291016,
         "drawdown": -27.3,
-        "peNow": 11.112172,
+        "peNow": 11.007092,
         "peHist": 9.0,
         "peHist3y": 9.0,
         "peHist6y": 8.8,
@@ -2042,9 +2042,9 @@
         "events": [],
         "governance_note": null,
         "quality": 5.5,
-        "valuation": 4.8,
+        "valuation": 4.9,
         "dislocation": 5.0,
-        "overall": 5.1,
+        "overall": 5.2,
         "status": "Neutral",
         "signal": false,
         "verdict": "Juengste Bewegung fundamental gestuetzt.",
@@ -2067,7 +2067,7 @@
           "piotroski": 7.4
         },
         "valuation_sub": {
-          "pe_vs_hist": 1.9,
+          "pe_vs_hist": 2.1,
           "pe_vs_sector": 9.0,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
@@ -2075,9 +2075,9 @@
           "margin_of_safety": null
         },
         "projection": {
-          "annual": 8.4,
+          "annual": 8.5,
           "base3": 28,
-          "low3": -2,
+          "low3": -1,
           "high3": 62,
           "prob": 43
         }
@@ -2287,7 +2287,7 @@
         "marketCap": 282023165952.0,
         "price": 180.94000244140625,
         "drawdown": -14.4,
-        "peNow": 26.414598,
+        "peNow": 26.109669,
         "peHist": 18.8,
         "peHist3y": 19.8,
         "peHist6y": 18.3,
@@ -2297,7 +2297,7 @@
         "evHist3y": null,
         "evHist6y": null,
         "evHist10y": null,
-        "impliedGrowth": 17,
+        "impliedGrowth": 16,
         "realistic": true,
         "events": [],
         "governance_note": null,
@@ -2331,7 +2331,7 @@
           "pe_vs_sector": 8.2,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
-          "reverse_dcf": 8.2,
+          "reverse_dcf": 8.3,
           "margin_of_safety": 5.7
         },
         "projection": {
@@ -2937,7 +2937,7 @@
         "marketCap": 220886269952.0,
         "price": 354.25,
         "drawdown": -39.7,
-        "peNow": 13.778686,
+        "peNow": 14.748126,
         "peHist": 10.9,
         "peHist3y": 11.6,
         "peHist6y": 10.3,
@@ -2947,14 +2947,14 @@
         "evHist3y": null,
         "evHist6y": null,
         "evHist10y": null,
-        "impliedGrowth": 5,
+        "impliedGrowth": 6,
         "realistic": true,
         "events": [],
         "governance_note": null,
         "quality": 5.3,
-        "valuation": 6.5,
+        "valuation": 6.4,
         "dislocation": 7.0,
-        "overall": 6.1,
+        "overall": 6.0,
         "status": "Neutral",
         "signal": false,
         "verdict": "Juengste Bewegung fundamental gestuetzt.",
@@ -2977,7 +2977,7 @@
           "piotroski": 9.0
         },
         "valuation_sub": {
-          "pe_vs_hist": 4.1,
+          "pe_vs_hist": 3.6,
           "pe_vs_sector": 9.0,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
@@ -2985,7 +2985,7 @@
           "margin_of_safety": 5.9
         },
         "projection": {
-          "annual": 11.4,
+          "annual": 11.2,
           "base3": 38,
           "low3": 7,
           "high3": 74,
@@ -3132,7 +3132,7 @@
         "marketCap": 199118733312.0,
         "price": 152.82000732421875,
         "drawdown": -49.2,
-        "peNow": 38.300755,
+        "peNow": 38.396988,
         "peHist": 33.1,
         "peHist3y": 36.2,
         "peHist6y": 31.4,
@@ -3264,7 +3264,7 @@
         "marketCap": 245596602368.0,
         "price": 130.0399932861328,
         "drawdown": -4.2,
-        "peNow": 31.334938,
+        "peNow": 31.18465,
         "peHist": 13.3,
         "peHist3y": 12.0,
         "peHist6y": 13.5,
@@ -3459,7 +3459,7 @@
         "marketCap": 112816422912.0,
         "price": 37.22999954223633,
         "drawdown": -24.1,
-        "peNow": 15.512499,
+        "peNow": 15.4481325,
         "peHist": 9.0,
         "peHist3y": 9.3,
         "peHist6y": 8.4,
@@ -3524,7 +3524,7 @@
         "marketCap": 100525514752.0,
         "price": 673.0,
         "drawdown": 0.0,
-        "peNow": 17.39018,
+        "peNow": 17.172749,
         "peHist": 11.9,
         "peHist3y": 11.7,
         "peHist6y": 12.0,
@@ -3849,7 +3849,7 @@
         "marketCap": 42032308224.0,
         "price": 180.25,
         "drawdown": -8.3,
-        "peNow": 62.15517,
+        "peNow": 61.51877,
         "peHist": null,
         "peHist3y": null,
         "peHist6y": null,
@@ -3859,7 +3859,7 @@
         "evHist3y": null,
         "evHist6y": null,
         "evHist10y": null,
-        "impliedGrowth": 49,
+        "impliedGrowth": 48,
         "realistic": true,
         "events": [],
         "governance_note": null,
@@ -4044,7 +4044,7 @@
         "marketCap": 36416765952.0,
         "price": 703.0,
         "drawdown": -4.3,
-        "peNow": 28.427011,
+        "peNow": 28.142515,
         "peHist": 17.1,
         "peHist3y": 17.4,
         "peHist6y": 16.6,
@@ -4088,12 +4088,12 @@
           "pe_vs_sector": 5.9,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
-          "reverse_dcf": 3.6,
+          "reverse_dcf": 3.7,
           "margin_of_safety": 9.8
         },
         "projection": {
           "annual": 9.6,
-          "base3": 31,
+          "base3": 32,
           "low3": 2,
           "high3": 67,
           "prob": 46
@@ -4189,9 +4189,9 @@
         "events": [],
         "governance_note": null,
         "quality": 7.1,
-        "valuation": 3.0,
+        "valuation": 2.9,
         "dislocation": 6.5,
-        "overall": 5.4,
+        "overall": 5.3,
         "status": "Solid",
         "signal": false,
         "verdict": "Juengste Bewegung fundamental gestuetzt.",
@@ -4215,17 +4215,17 @@
         },
         "valuation_sub": {
           "pe_vs_hist": 1,
-          "pe_vs_sector": 7.0,
+          "pe_vs_sector": 6.2,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
           "reverse_dcf": 1,
           "margin_of_safety": 1
         },
         "projection": {
-          "annual": 9.1,
+          "annual": 9.0,
           "base3": 30,
           "low3": 0,
-          "high3": 65,
+          "high3": 64,
           "prob": 45
         }
       },
@@ -4448,7 +4448,7 @@
         "realistic": false,
         "events": [],
         "governance_note": null,
-        "quality": 5.9,
+        "quality": 5.8,
         "valuation": 3.5,
         "dislocation": 5.0,
         "overall": 4.8,
@@ -4468,7 +4468,7 @@
           "fcf_generative": 3.3,
           "moat": 4.8,
           "extrinsic_risk": null,
-          "balance": 7.6,
+          "balance": 7.0,
           "management": 6.6,
           "earnings_quality": 9.6,
           "piotroski": 7.0
@@ -4482,11 +4482,11 @@
           "margin_of_safety": 1
         },
         "projection": {
-          "annual": 7.4,
+          "annual": 7.3,
           "base3": 24,
           "low3": -5,
-          "high3": 58,
-          "prob": 41
+          "high3": 57,
+          "prob": 40
         }
       },
       {
@@ -4499,7 +4499,7 @@
         "marketCap": 22555703296.0,
         "price": 227.8000030517578,
         "drawdown": -2.2,
-        "peNow": 43.390476,
+        "peNow": 43.556404,
         "peHist": 29.2,
         "peHist3y": 31.5,
         "peHist6y": 28.8,
@@ -4561,7 +4561,7 @@
         "sector": "Industrials",
         "region": "CH",
         "isFin": false,
-        "marketCap": 20717996032.0,
+        "marketCap": 20698568704.0,
         "price": 104.75,
         "drawdown": 0.0,
         "peNow": 30.808823,
@@ -4579,7 +4579,7 @@
         "events": [],
         "governance_note": null,
         "quality": 6.6,
-        "valuation": 2.9,
+        "valuation": 2.8,
         "dislocation": 6.5,
         "overall": 5.1,
         "status": "Solid",
@@ -4605,18 +4605,18 @@
         },
         "valuation_sub": {
           "pe_vs_hist": 1,
-          "pe_vs_sector": 6.2,
+          "pe_vs_sector": 5.5,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
           "reverse_dcf": 1,
           "margin_of_safety": 1
         },
         "projection": {
-          "annual": 8.3,
+          "annual": 8.2,
           "base3": 27,
           "low3": -2,
           "high3": 61,
-          "prob": 43
+          "prob": 42
         }
       },
       {
@@ -4694,7 +4694,7 @@
         "marketCap": 18615881728.0,
         "price": 116.75,
         "drawdown": -41.6,
-        "peNow": 51.659294,
+        "peNow": 50.541126,
         "peHist": 54.5,
         "peHist3y": 59.2,
         "peHist6y": 55.1,
@@ -4704,14 +4704,14 @@
         "evHist3y": null,
         "evHist6y": null,
         "evHist10y": null,
-        "impliedGrowth": 39,
+        "impliedGrowth": 38,
         "realistic": false,
         "events": [],
         "governance_note": null,
         "quality": 6.0,
         "valuation": 4.1,
         "dislocation": 5.5,
-        "overall": 5.1,
+        "overall": 5.2,
         "status": "Overvalued",
         "signal": false,
         "verdict": "Juengste Bewegung fundamental gestuetzt.",
@@ -4734,7 +4734,7 @@
           "piotroski": 7.0
         },
         "valuation_sub": {
-          "pe_vs_hist": 5.9,
+          "pe_vs_hist": 6.0,
           "pe_vs_sector": 5.5,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
@@ -4744,7 +4744,7 @@
         "projection": {
           "annual": 8.5,
           "base3": 28,
-          "low3": -2,
+          "low3": -1,
           "high3": 62,
           "prob": 43
         }
@@ -4759,7 +4759,7 @@
         "marketCap": 18567249920.0,
         "price": 573.7999877929688,
         "drawdown": -16.4,
-        "peNow": 31.016216,
+        "peNow": 30.570057,
         "peHist": 26.2,
         "peHist3y": 27.1,
         "peHist6y": 25.6,
@@ -4769,14 +4769,14 @@
         "evHist3y": null,
         "evHist6y": null,
         "evHist10y": null,
-        "impliedGrowth": 21,
+        "impliedGrowth": 20,
         "realistic": false,
         "events": [],
         "governance_note": null,
         "quality": 7.1,
-        "valuation": 3.2,
+        "valuation": 3.5,
         "dislocation": 6.5,
-        "overall": 5.4,
+        "overall": 5.6,
         "status": "Solid",
         "signal": false,
         "verdict": "Juengste Bewegung fundamental gestuetzt.",
@@ -4799,19 +4799,19 @@
           "piotroski": 8.0
         },
         "valuation_sub": {
-          "pe_vs_hist": 2.9,
-          "pe_vs_sector": 4.8,
+          "pe_vs_hist": 3.1,
+          "pe_vs_sector": 7.0,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
           "reverse_dcf": 1,
           "margin_of_safety": 1
         },
         "projection": {
-          "annual": 9.4,
-          "base3": 31,
-          "low3": 1,
-          "high3": 66,
-          "prob": 45
+          "annual": 9.8,
+          "base3": 32,
+          "low3": 2,
+          "high3": 68,
+          "prob": 47
         }
       },
       {
@@ -4886,11 +4886,11 @@
         "sector": "Financials",
         "region": "CH",
         "isFin": true,
-        "marketCap": 15114075136.0,
+        "marketCap": 15100432384.0,
         "price": 586.2000122070312,
         "drawdown": -56.8,
         "peNow": 12.799128,
-        "peHist": 22.4,
+        "peHist": 22.3,
         "peHist3y": 22.5,
         "peHist6y": 22.3,
         "peHist10y": 22.3,
@@ -4954,7 +4954,7 @@
         "marketCap": 14563926016.0,
         "price": 486.0,
         "drawdown": -31.5,
-        "peNow": 71.260994,
+        "peNow": 70.332855,
         "peHist": 45.9,
         "peHist3y": 51.1,
         "peHist6y": 44.7,
@@ -4964,7 +4964,7 @@
         "evHist3y": null,
         "evHist6y": null,
         "evHist10y": null,
-        "impliedGrowth": 57,
+        "impliedGrowth": 56,
         "realistic": false,
         "events": [],
         "governance_note": null,
@@ -4994,7 +4994,7 @@
           "piotroski": 7.8
         },
         "valuation_sub": {
-          "pe_vs_hist": 1,
+          "pe_vs_hist": 1.1,
           "pe_vs_sector": 1.8,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
@@ -5002,8 +5002,8 @@
           "margin_of_safety": 1
         },
         "projection": {
-          "annual": 8.4,
-          "base3": 27,
+          "annual": 8.5,
+          "base3": 28,
           "low3": -2,
           "high3": 62,
           "prob": 43
@@ -5019,7 +5019,7 @@
         "marketCap": 12654487552.0,
         "price": 61.5,
         "drawdown": -40.4,
-        "peNow": 11.222628,
+        "peNow": 11.101083,
         "peHist": 13.7,
         "peHist3y": 15.3,
         "peHist6y": 13.7,
@@ -5068,9 +5068,9 @@
         },
         "projection": {
           "annual": 14.1,
-          "base3": 48,
+          "base3": 49,
           "low3": 16,
-          "high3": 86,
+          "high3": 87,
           "prob": 57
         }
       },
@@ -5084,7 +5084,7 @@
         "marketCap": 11949630464.0,
         "price": 84.26000213623047,
         "drawdown": -78.8,
-        "peNow": 19.779343,
+        "peNow": 19.063349,
         "peHist": 17.8,
         "peHist3y": 16.9,
         "peHist6y": 18.1,
@@ -5094,14 +5094,14 @@
         "evHist3y": null,
         "evHist6y": null,
         "evHist10y": null,
-        "impliedGrowth": 11,
+        "impliedGrowth": 10,
         "realistic": false,
         "events": [],
         "governance_note": null,
         "quality": 7.3,
-        "valuation": 4.7,
+        "valuation": 4.9,
         "dislocation": 7.0,
-        "overall": 6.2,
+        "overall": 6.3,
         "status": "Solid",
         "signal": false,
         "verdict": "Juengste Bewegung fundamental gestuetzt.",
@@ -5124,18 +5124,18 @@
           "piotroski": 7.8
         },
         "valuation_sub": {
-          "pe_vs_hist": 3.7,
-          "pe_vs_sector": 7.9,
+          "pe_vs_hist": 4.3,
+          "pe_vs_sector": 8.1,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
-          "reverse_dcf": 3.4,
+          "reverse_dcf": 3.6,
           "margin_of_safety": 3.8
         },
         "projection": {
-          "annual": 11.8,
-          "base3": 40,
-          "low3": 9,
-          "high3": 76,
+          "annual": 12.1,
+          "base3": 41,
+          "low3": 10,
+          "high3": 78,
           "prob": 52
         }
       },
@@ -5276,7 +5276,7 @@
         "sector": "Real Estate",
         "region": "CH",
         "isFin": false,
-        "marketCap": 10662946816.0,
+        "marketCap": 10663061504.0,
         "price": 132.89999389648438,
         "drawdown": -7.0,
         "peNow": 26.110018,
@@ -5474,7 +5474,7 @@
         "marketCap": 7112620032.0,
         "price": 180.60000610351562,
         "drawdown": -0.2,
-        "peNow": 28.35165,
+        "peNow": 27.956657,
         "peHist": 21.1,
         "peHist3y": 21.2,
         "peHist6y": 20.5,
@@ -5491,7 +5491,7 @@
         "quality": 6.7,
         "valuation": 3.2,
         "dislocation": 6.5,
-        "overall": 5.2,
+        "overall": 5.3,
         "status": "Solid",
         "signal": false,
         "verdict": "Juengste Bewegung fundamental gestuetzt.",
@@ -5514,7 +5514,7 @@
           "piotroski": 6.0
         },
         "valuation_sub": {
-          "pe_vs_hist": 1.9,
+          "pe_vs_hist": 2.1,
           "pe_vs_sector": 2.5,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
@@ -5522,10 +5522,10 @@
           "margin_of_safety": 1
         },
         "projection": {
-          "annual": 8.8,
+          "annual": 8.9,
           "base3": 29,
-          "low3": -1,
-          "high3": 63,
+          "low3": 0,
+          "high3": 64,
           "prob": 44
         }
       },
@@ -5539,7 +5539,7 @@
         "marketCap": 6783860736.0,
         "price": 147.89999389648438,
         "drawdown": -9.2,
-        "peNow": 15.438413,
+        "peNow": 15.294725,
         "peHist": 15.9,
         "peHist3y": 16.7,
         "peHist6y": 15.9,
@@ -5579,7 +5579,7 @@
           "piotroski": 8.5
         },
         "valuation_sub": {
-          "pe_vs_hist": 5.8,
+          "pe_vs_hist": 5.9,
           "pe_vs_sector": 9.2,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
@@ -5590,7 +5590,7 @@
           "annual": 6.6,
           "base3": 21,
           "low3": -7,
-          "high3": 54,
+          "high3": 55,
           "prob": 39
         }
       },
@@ -5604,7 +5604,7 @@
         "marketCap": 6781003264.0,
         "price": 128.5,
         "drawdown": -28.5,
-        "peNow": 18.330956,
+        "peNow": 18.22695,
         "peHist": 16.0,
         "peHist3y": 16.9,
         "peHist6y": 15.2,
@@ -5653,7 +5653,7 @@
         },
         "projection": {
           "annual": 6.4,
-          "base3": 20,
+          "base3": 21,
           "low3": -8,
           "high3": 54,
           "prob": 38
@@ -5669,7 +5669,7 @@
         "marketCap": 6571663360.0,
         "price": 46.439998626708984,
         "drawdown": -62.9,
-        "peNow": 32.475525,
+        "peNow": 32.704224,
         "peHist": 51.0,
         "peHist3y": 44.2,
         "peHist6y": 54.7,
@@ -5713,12 +5713,12 @@
           "pe_vs_sector": 7.0,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
-          "reverse_dcf": 6.7,
+          "reverse_dcf": 6.6,
           "margin_of_safety": 10
         },
         "projection": {
           "annual": 11.2,
-          "base3": 38,
+          "base3": 37,
           "low3": 7,
           "high3": 74,
           "prob": 50
@@ -5749,7 +5749,7 @@
         "events": [],
         "governance_note": null,
         "quality": 6.8,
-        "valuation": 4.0,
+        "valuation": 3.9,
         "dislocation": 6.5,
         "overall": 5.6,
         "status": "Solid",
@@ -5775,17 +5775,17 @@
         },
         "valuation_sub": {
           "pe_vs_hist": 1,
-          "pe_vs_sector": 5.5,
+          "pe_vs_sector": 4.8,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
           "reverse_dcf": 4.7,
           "margin_of_safety": 4.0
         },
         "projection": {
-          "annual": 10.0,
+          "annual": 9.9,
           "base3": 33,
           "low3": 3,
-          "high3": 69,
+          "high3": 68,
           "prob": 47
         }
       },
@@ -5799,7 +5799,7 @@
         "marketCap": 6199362048.0,
         "price": 183.10000610351562,
         "drawdown": -2.2,
-        "peNow": 20.61937,
+        "peNow": 21.2413,
         "peHist": 25.0,
         "peHist3y": 13.7,
         "peHist6y": 28.0,
@@ -5809,14 +5809,14 @@
         "evHist3y": null,
         "evHist6y": null,
         "evHist10y": null,
-        "impliedGrowth": 11,
+        "impliedGrowth": 12,
         "realistic": false,
         "events": [],
         "governance_note": null,
         "quality": 5.5,
         "valuation": 5.0,
         "dislocation": 5.0,
-        "overall": 5.3,
+        "overall": 5.2,
         "status": "Neutral",
         "signal": false,
         "verdict": "Juengste Bewegung fundamental gestuetzt.",
@@ -5839,18 +5839,18 @@
           "piotroski": 9.0
         },
         "valuation_sub": {
-          "pe_vs_hist": 5.9,
+          "pe_vs_hist": 5.8,
           "pe_vs_sector": 9.2,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
-          "reverse_dcf": 3.6,
+          "reverse_dcf": 3.5,
           "margin_of_safety": 1
         },
         "projection": {
           "annual": 8.8,
           "base3": 29,
-          "low3": 0,
-          "high3": 64,
+          "low3": -1,
+          "high3": 63,
           "prob": 44
         }
       },
@@ -5864,7 +5864,7 @@
         "marketCap": 6158010880.0,
         "price": 200.60000610351562,
         "drawdown": -21.3,
-        "peNow": 17.689594,
+        "peNow": 17.658451,
         "peHist": 18.4,
         "peHist3y": 17.5,
         "peHist6y": 18.4,
@@ -6186,14 +6186,14 @@
         "sector": "Technology",
         "region": "CH",
         "isFin": false,
-        "marketCap": 4750335488.0,
+        "marketCap": 4705860608.0,
         "price": 69.9000015258789,
         "drawdown": -57.8,
-        "peNow": 28.185484,
-        "peHist": 27.2,
-        "peHist3y": 23.9,
-        "peHist6y": 29.1,
-        "peHist10y": 29.1,
+        "peNow": 27.960001,
+        "peHist": 26.9,
+        "peHist3y": 23.7,
+        "peHist6y": 28.8,
+        "peHist10y": 28.8,
         "evNow": null,
         "evHist": null,
         "evHist3y": null,
@@ -6230,11 +6230,11 @@
         },
         "valuation_sub": {
           "pe_vs_hist": 5.3,
-          "pe_vs_sector": 6.2,
+          "pe_vs_sector": 6.1,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
-          "reverse_dcf": 2.1,
-          "margin_of_safety": 2.0
+          "reverse_dcf": 2.2,
+          "margin_of_safety": 2.1
         },
         "projection": {
           "annual": 10.9,
