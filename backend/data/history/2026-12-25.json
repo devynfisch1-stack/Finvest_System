@@ -1,0 +1,805 @@
+{
+  "generated": "2026-12-25T09:54:11.384155Z",
+  "scores": {
+    "AAPL": {
+      "overall": 5.4,
+      "quality": 7.3,
+      "valuation": 3.0,
+      "status": "Solid",
+      "peNow": 38.49332,
+      "drawdown": -3.6
+    },
+    "GOOGL": {
+      "overall": 5.5,
+      "quality": 6.3,
+      "valuation": 4.8,
+      "status": "Neutral",
+      "peNow": 15.153131,
+      "drawdown": -27.1
+    },
+    "MSFT": {
+      "overall": 6.9,
+      "quality": 6.8,
+      "valuation": 6.7,
+      "status": "Outlier",
+      "peNow": 24.354385,
+      "drawdown": -15.9
+    },
+    "NVDA": {
+      "overall": 4.0,
+      "quality": 7.3,
+      "valuation": 7.0,
+      "status": "Overvalued",
+      "peNow": 15.234157,
+      "drawdown": -40.6
+    },
+    "AMZN": {
+      "overall": 6.9,
+      "quality": 5.8,
+      "valuation": 8.4,
+      "status": "Solid",
+      "peNow": 22.203238,
+      "drawdown": -3.5
+    },
+    "SPCX": {
+      "overall": 5.5,
+      "quality": 5.9,
+      "valuation": 5.2,
+      "status": "Neutral",
+      "peNow": 674.5652,
+      "drawdown": -26.6
+    },
+    "AVGO": {
+      "overall": 6.4,
+      "quality": 6.9,
+      "valuation": 5.7,
+      "status": "Solid",
+      "peNow": 42.790546,
+      "drawdown": -16.8
+    },
+    "META": {
+      "overall": 6.0,
+      "quality": 6.9,
+      "valuation": 4.8,
+      "status": "Solid",
+      "peNow": 25.14125,
+      "drawdown": -6.3
+    },
+    "TSLA": {
+      "overall": 4.0,
+      "quality": 4.6,
+      "valuation": 2.8,
+      "status": "Overvalued",
+      "peNow": 432.43954,
+      "drawdown": -19.7
+    },
+    "BRK.B": {
+      "overall": 4.8,
+      "quality": 5.7,
+      "valuation": 3.6,
+      "status": "Overvalued",
+      "peNow": 16.452282,
+      "drawdown": -0.9
+    },
+    "LLY": {
+      "overall": 5.4,
+      "quality": 5.9,
+      "valuation": 5.0,
+      "status": "Neutral",
+      "peNow": 43.81078,
+      "drawdown": -6.5
+    },
+    "WMT": {
+      "overall": 4.3,
+      "quality": 5.2,
+      "valuation": 3.0,
+      "status": "Overvalued",
+      "peNow": 45.184784,
+      "drawdown": -6.7
+    },
+    "MU": {
+      "overall": 8.1,
+      "quality": 8.0,
+      "valuation": 8.0,
+      "status": "Outlier",
+      "peNow": 6.8572073,
+      "drawdown": -37.3
+    },
+    "V": {
+      "overall": 4.8,
+      "quality": 6.1,
+      "valuation": 3.2,
+      "status": "Overvalued",
+      "peNow": 35.936546,
+      "drawdown": 0.0
+    },
+    "JPM": {
+      "overall": 5.4,
+      "quality": 6.1,
+      "valuation": 4.8,
+      "status": "Neutral",
+      "peNow": 13.066275,
+      "drawdown": -14.3
+    },
+    "AMD": {
+      "overall": 4.7,
+      "quality": 5.3,
+      "valuation": 3.8,
+      "status": "Overvalued",
+      "peNow": 102.79915,
+      "drawdown": -25.9
+    },
+    "XOM": {
+      "overall": 5.7,
+      "quality": 5.7,
+      "valuation": 6.0,
+      "status": "Solid",
+      "peNow": 16.194136,
+      "drawdown": -13.9
+    },
+    "JNJ": {
+      "overall": 4.9,
+      "quality": 5.6,
+      "valuation": 4.2,
+      "status": "Overvalued",
+      "peNow": 39.113808,
+      "drawdown": -9.3
+    },
+    "MA": {
+      "overall": 5.2,
+      "quality": 7.0,
+      "valuation": 2.8,
+      "status": "Solid",
+      "peNow": 35.870747,
+      "drawdown": 0.0
+    },
+    "CSCO": {
+      "overall": 4.0,
+      "quality": 6.1,
+      "valuation": 2.9,
+      "status": "Overvalued",
+      "peNow": 35.43351,
+      "drawdown": 0.0
+    },
+    "ABBV": {
+      "overall": 5.1,
+      "quality": 6.0,
+      "valuation": 4.0,
+      "status": "Overvalued",
+      "peNow": 50.71404,
+      "drawdown": -2.6
+    },
+    "PLTR": {
+      "overall": 6.1,
+      "quality": 7.4,
+      "valuation": 4.5,
+      "status": "Solid",
+      "peNow": 139.7047,
+      "drawdown": -0.4
+    },
+    "COST": {
+      "overall": 4.8,
+      "quality": 6.0,
+      "valuation": 3.4,
+      "status": "Overvalued",
+      "peNow": 47.984035,
+      "drawdown": -4.8
+    },
+    "PANW": {
+      "overall": 4.3,
+      "quality": 5.1,
+      "valuation": 3.2,
+      "status": "Overvalued",
+      "peNow": 878.8597,
+      "drawdown": 0.0
+    },
+    "CVX": {
+      "overall": 5.5,
+      "quality": 5.6,
+      "valuation": 5.6,
+      "status": "Solid",
+      "peNow": 15.099351,
+      "drawdown": -10.2
+    },
+    "PG": {
+      "overall": 4.8,
+      "quality": 5.4,
+      "valuation": 3.9,
+      "status": "Overvalued",
+      "peNow": 26.57982,
+      "drawdown": -0.3
+    },
+    "KO": {
+      "overall": 4.0,
+      "quality": 4.3,
+      "valuation": 3.2,
+      "status": "Overvalued",
+      "peNow": 27.58651,
+      "drawdown": -4.9
+    },
+    "ORCL": {
+      "overall": 5.6,
+      "quality": 4.2,
+      "valuation": 6.6,
+      "status": "Value Trap",
+      "peNow": 20.484642,
+      "drawdown": -62.9
+    },
+    "GE": {
+      "overall": 4.0,
+      "quality": 6.3,
+      "valuation": 3.9,
+      "status": "Overvalued",
+      "peNow": 41.15657,
+      "drawdown": -5.4
+    },
+    "MRK": {
+      "overall": 4.7,
+      "quality": 5.6,
+      "valuation": 3.7,
+      "status": "Overvalued",
+      "peNow": 138.86,
+      "drawdown": -10.2
+    },
+    "HD": {
+      "overall": 5.3,
+      "quality": 5.8,
+      "valuation": 4.9,
+      "status": "Neutral",
+      "peNow": 23.326315,
+      "drawdown": -18.8
+    },
+    "BAC": {
+      "overall": 5.1,
+      "quality": 5.5,
+      "valuation": 4.7,
+      "status": "Neutral",
+      "peNow": 11.406251,
+      "drawdown": -25.9
+    },
+    "UNH": {
+      "overall": 5.4,
+      "quality": 3.8,
+      "valuation": 6.6,
+      "status": "Value Trap",
+      "peNow": 19.997147,
+      "drawdown": -40.8
+    },
+    "INTC": {
+      "overall": 4.7,
+      "quality": 3.6,
+      "valuation": 5.5,
+      "status": "Neutral",
+      "peNow": null,
+      "drawdown": -59.5
+    },
+    "ANET": {
+      "overall": 5.3,
+      "quality": 6.5,
+      "valuation": 3.4,
+      "status": "Solid",
+      "peNow": 62.879353,
+      "drawdown": 0.0
+    },
+    "PM": {
+      "overall": 5.4,
+      "quality": 5.8,
+      "valuation": 5.2,
+      "status": "Neutral",
+      "peNow": 27.113234,
+      "drawdown": -12.0
+    },
+    "RTX": {
+      "overall": 3.8,
+      "quality": 3.6,
+      "valuation": 3.6,
+      "status": "Overvalued",
+      "peNow": 33.49921,
+      "drawdown": -5.9
+    },
+    "CAT": {
+      "overall": 4.6,
+      "quality": 5.0,
+      "valuation": 3.8,
+      "status": "Overvalued",
+      "peNow": 23.107536,
+      "drawdown": -44.5
+    },
+    "NFLX": {
+      "overall": 6.4,
+      "quality": 5.4,
+      "valuation": 7.4,
+      "status": "Neutral",
+      "peNow": 18.956646,
+      "drawdown": -51.0
+    },
+    "TXN": {
+      "overall": 4.6,
+      "quality": 5.1,
+      "valuation": 3.8,
+      "status": "Overvalued",
+      "peNow": 38.092087,
+      "drawdown": -10.7
+    },
+    "MS": {
+      "overall": 4.6,
+      "quality": 4.9,
+      "valuation": 4.0,
+      "status": "Overvalued",
+      "peNow": 13.343354,
+      "drawdown": -25.3
+    },
+    "WFC": {
+      "overall": 5.1,
+      "quality": 5.2,
+      "valuation": 5.1,
+      "status": "Neutral",
+      "peNow": 11.197755,
+      "drawdown": -15.3
+    },
+    "GS": {
+      "overall": 5.6,
+      "quality": 5.4,
+      "valuation": 5.9,
+      "status": "Neutral",
+      "peNow": 11.778432,
+      "drawdown": -28.1
+    },
+    "AMAT": {
+      "overall": 4.0,
+      "quality": 6.8,
+      "valuation": 3.4,
+      "status": "Overvalued",
+      "peNow": 23.575277,
+      "drawdown": -58.7
+    },
+    "DELL": {
+      "overall": 6.0,
+      "quality": 5.3,
+      "valuation": 6.2,
+      "status": "Neutral",
+      "peNow": 15.391756,
+      "drawdown": -37.1
+    },
+    "LRCX": {
+      "overall": 6.3,
+      "quality": 5.7,
+      "valuation": 6.7,
+      "status": "Solid",
+      "peNow": 26.684053,
+      "drawdown": -58.6
+    },
+    "GEV": {
+      "overall": 5.2,
+      "quality": 4.6,
+      "valuation": 5.9,
+      "status": "Neutral",
+      "peNow": 21.363611,
+      "drawdown": -30.7
+    },
+    "AXP": {
+      "overall": 4.0,
+      "quality": 5.7,
+      "valuation": 6.5,
+      "status": "Overvalued",
+      "peNow": 17.27662,
+      "drawdown": -19.4
+    },
+    "KLAC": {
+      "overall": 4.0,
+      "quality": 3.9,
+      "valuation": 5.6,
+      "status": "Overvalued",
+      "peNow": 34.824123,
+      "drawdown": -53.9
+    },
+    "SNDK": {
+      "overall": 7.6,
+      "quality": 7.3,
+      "valuation": 7.6,
+      "status": "Outlier",
+      "peNow": 5.8501673,
+      "drawdown": -70.0
+    },
+    "NOVN": {
+      "overall": 5.5,
+      "quality": 7.1,
+      "valuation": 3.3,
+      "status": "Solid",
+      "peNow": 31.357313,
+      "drawdown": -3.7
+    },
+    "NESN": {
+      "overall": 5.2,
+      "quality": 6.7,
+      "valuation": 3.0,
+      "status": "Solid",
+      "peNow": 30.038061,
+      "drawdown": -21.7
+    },
+    "ABBN": {
+      "overall": 4.7,
+      "quality": 6.5,
+      "valuation": 2.7,
+      "status": "Overvalued",
+      "peNow": 31.863634,
+      "drawdown": -20.8
+    },
+    "UBSG": {
+      "overall": 6.8,
+      "quality": 7.6,
+      "valuation": 5.9,
+      "status": "Solid",
+      "peNow": 15.684647,
+      "drawdown": -22.9
+    },
+    "ZURN": {
+      "overall": 4.8,
+      "quality": 6.3,
+      "valuation": 2.9,
+      "status": "Overvalued",
+      "peNow": 17.72391,
+      "drawdown": 0.0
+    },
+    "CFR": {
+      "overall": 6.0,
+      "quality": 6.6,
+      "valuation": 5.1,
+      "status": "Solid",
+      "peNow": 25.341425,
+      "drawdown": -14.7
+    },
+    "LISN": {
+      "overall": 4.7,
+      "quality": 5.4,
+      "valuation": 3.7,
+      "status": "Overvalued",
+      "peNow": 27.254831,
+      "drawdown": -34.8
+    },
+    "LONN": {
+      "overall": 4.7,
+      "quality": 4.5,
+      "valuation": 4.7,
+      "status": "Neutral",
+      "peNow": 47.35099,
+      "drawdown": -5.5
+    },
+    "SREN": {
+      "overall": 6.3,
+      "quality": 6.4,
+      "valuation": 6.1,
+      "status": "Solid",
+      "peNow": 11.63469,
+      "drawdown": -4.8
+    },
+    "GALD": {
+      "overall": 5.5,
+      "quality": 5.6,
+      "valuation": 5.5,
+      "status": "Solid",
+      "peNow": 63.020473,
+      "drawdown": -6.0
+    },
+    "HOLN": {
+      "overall": 4.0,
+      "quality": 5.2,
+      "valuation": 2.5,
+      "status": "Overvalued",
+      "peNow": 104.48572,
+      "drawdown": -23.9
+    },
+    "GIVN": {
+      "overall": 4.2,
+      "quality": 5.2,
+      "valuation": 2.8,
+      "status": "Overvalued",
+      "peNow": 41.21714,
+      "drawdown": -5.2
+    },
+    "SCMN": {
+      "overall": 5.5,
+      "quality": 6.4,
+      "valuation": 4.5,
+      "status": "Neutral",
+      "peNow": 29.163332,
+      "drawdown": -0.8
+    },
+    "SDZ": {
+      "overall": 4.5,
+      "quality": 5.2,
+      "valuation": 3.6,
+      "status": "Overvalued",
+      "peNow": 72.35898,
+      "drawdown": -2.6
+    },
+    "ALC": {
+      "overall": 4.7,
+      "quality": 5.7,
+      "valuation": 3.5,
+      "status": "Overvalued",
+      "peNow": 62.055042,
+      "drawdown": -19.5
+    },
+    "SCHP": {
+      "overall": 5.3,
+      "quality": 7.1,
+      "valuation": 2.9,
+      "status": "Solid",
+      "peNow": 31.063395,
+      "drawdown": -2.7
+    },
+    "SIKA": {
+      "overall": 5.1,
+      "quality": 5.0,
+      "valuation": 5.0,
+      "status": "Neutral",
+      "peNow": 30.06173,
+      "drawdown": -44.9
+    },
+    "SLHN": {
+      "overall": 5.2,
+      "quality": 6.3,
+      "valuation": 4.1,
+      "status": "Overvalued",
+      "peNow": 21.6115,
+      "drawdown": -1.1
+    },
+    "KNIN": {
+      "overall": 4.8,
+      "quality": 5.8,
+      "valuation": 3.5,
+      "status": "Overvalued",
+      "peNow": 26.524391,
+      "drawdown": -25.6
+    },
+    "HBAN": {
+      "overall": 4.1,
+      "quality": 5.4,
+      "valuation": 2.4,
+      "status": "Overvalued",
+      "peNow": 44.665394,
+      "drawdown": 0.0
+    },
+    "SGSN": {
+      "overall": 5.1,
+      "quality": 6.6,
+      "valuation": 2.8,
+      "status": "Solid",
+      "peNow": 31.455881,
+      "drawdown": 0.0
+    },
+    "STMN": {
+      "overall": 5.2,
+      "quality": 6.1,
+      "valuation": 4.1,
+      "status": "Overvalued",
+      "peNow": 51.38528,
+      "drawdown": -40.6
+    },
+    "SOON": {
+      "overall": 5.1,
+      "quality": 6.3,
+      "valuation": 3.7,
+      "status": "Overvalued",
+      "peNow": 31.42006,
+      "drawdown": -13.1
+    },
+    "GEBN": {
+      "overall": 5.5,
+      "quality": 7.1,
+      "valuation": 3.5,
+      "status": "Solid",
+      "peNow": 30.99627,
+      "drawdown": -15.3
+    },
+    "EMSN": {
+      "overall": 5.7,
+      "quality": 7.7,
+      "valuation": 3.1,
+      "status": "Solid",
+      "peNow": 38.806705,
+      "drawdown": -13.7
+    },
+    "PGHN": {
+      "overall": 7.9,
+      "quality": 7.7,
+      "valuation": 8.0,
+      "status": "Outlier",
+      "peNow": 12.882096,
+      "drawdown": -56.5
+    },
+    "VACN": {
+      "overall": 5.2,
+      "quality": 7.0,
+      "valuation": 2.5,
+      "status": "Solid",
+      "peNow": 68.3068,
+      "drawdown": -33.5
+    },
+    "BAER": {
+      "overall": 6.9,
+      "quality": 6.0,
+      "valuation": 7.8,
+      "status": "Solid",
+      "peNow": 11.422382,
+      "drawdown": -38.7
+    },
+    "LOGN": {
+      "overall": 6.2,
+      "quality": 7.3,
+      "valuation": 4.8,
+      "status": "Solid",
+      "peNow": 19.352942,
+      "drawdown": -78.5
+    },
+    "UHR": {
+      "overall": 4.4,
+      "quality": 5.2,
+      "valuation": 3.1,
+      "status": "Overvalued",
+      "peNow": 1291.7648,
+      "drawdown": -50.7
+    },
+    "BCVN": {
+      "overall": 5.0,
+      "quality": 5.9,
+      "valuation": 4.1,
+      "status": "Overvalued",
+      "peNow": 24.453125,
+      "drawdown": -10.4
+    },
+    "SPSN": {
+      "overall": 4.0,
+      "quality": 3.8,
+      "valuation": 4.5,
+      "status": "Overvalued",
+      "peNow": 26.286837,
+      "drawdown": -6.4
+    },
+    "BEAN": {
+      "overall": 5.3,
+      "quality": 7.0,
+      "valuation": 2.9,
+      "status": "Solid",
+      "peNow": 49.130695,
+      "drawdown": -15.1
+    },
+    "BARN": {
+      "overall": 4.6,
+      "quality": 4.6,
+      "valuation": 4.3,
+      "status": "Overvalued",
+      "peNow": 46.916607,
+      "drawdown": -37.9
+    },
+    "VZN": {
+      "overall": 5.2,
+      "quality": 6.7,
+      "valuation": 3.1,
+      "status": "Solid",
+      "peNow": 28.69969,
+      "drawdown": 0.0
+    },
+    "PSPN": {
+      "overall": 4.6,
+      "quality": 4.5,
+      "valuation": 4.6,
+      "status": "Neutral",
+      "peNow": 15.243019,
+      "drawdown": -9.5
+    },
+    "ACLN": {
+      "overall": 5.6,
+      "quality": 6.8,
+      "valuation": 3.8,
+      "status": "Solid",
+      "peNow": 31.711111,
+      "drawdown": -19.7
+    },
+    "AVOL": {
+      "overall": 6.0,
+      "quality": 4.8,
+      "valuation": 7.0,
+      "status": "Neutral",
+      "peNow": 32.929577,
+      "drawdown": -62.6
+    },
+    "SUN": {
+      "overall": 5.2,
+      "quality": 5.5,
+      "valuation": 5.0,
+      "status": "Neutral",
+      "peNow": 21.554525,
+      "drawdown": -0.8
+    },
+    "FHZN": {
+      "overall": 5.2,
+      "quality": 4.8,
+      "valuation": 5.6,
+      "status": "Neutral",
+      "peNow": 17.922537,
+      "drawdown": -20.2
+    },
+    "LUKN": {
+      "overall": 4.4,
+      "quality": 4.4,
+      "valuation": 4.2,
+      "status": "Overvalued",
+      "peNow": 19.684542,
+      "drawdown": -8.2
+    },
+    "BKW": {
+      "overall": 4.7,
+      "quality": 4.5,
+      "valuation": 4.6,
+      "status": "Neutral",
+      "peNow": 16.35461,
+      "drawdown": -35.9
+    },
+    "SFSN": {
+      "overall": 4.7,
+      "quality": 5.6,
+      "valuation": 3.6,
+      "status": "Overvalued",
+      "peNow": 22.701063,
+      "drawdown": 0.0
+    },
+    "SQN": {
+      "overall": 5.7,
+      "quality": 5.6,
+      "valuation": 5.9,
+      "status": "Solid",
+      "peNow": 14.478261,
+      "drawdown": -40.3
+    },
+    "TEMN": {
+      "overall": 5.8,
+      "quality": 6.9,
+      "valuation": 4.2,
+      "status": "Solid",
+      "peNow": 28.84,
+      "drawdown": -56.5
+    },
+    "BANB": {
+      "overall": 5.2,
+      "quality": 4.7,
+      "valuation": 5.6,
+      "status": "Neutral",
+      "peNow": 32.651516,
+      "drawdown": -59.2
+    },
+    "EFGN": {
+      "overall": 4.4,
+      "quality": 4.9,
+      "valuation": 3.4,
+      "status": "Overvalued",
+      "peNow": 18.348837,
+      "drawdown": -53.7
+    },
+    "HUBN": {
+      "overall": 4.3,
+      "quality": 5.4,
+      "valuation": 2.5,
+      "status": "Overvalued",
+      "peNow": 44.568527,
+      "drawdown": -38.8
+    },
+    "ROG": {
+      "overall": 5.4,
+      "quality": 5.5,
+      "valuation": 5.5,
+      "status": "Solid",
+      "peNow": null,
+      "drawdown": null
+    },
+    "GLEN": {
+      "overall": 5.4,
+      "quality": 5.5,
+      "valuation": 5.5,
+      "status": "Solid",
+      "peNow": null,
+      "drawdown": null
+    }
+  }
+}
