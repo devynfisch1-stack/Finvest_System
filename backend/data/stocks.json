@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T09:54:11.384155Z",
+  "generated": "2026-12-26T09:26:53.906427Z",
   "regions": {
     "US": [
       {
@@ -77,7 +77,7 @@
         "marketCap": 3601035427840.0,
         "price": 292.9100036621094,
         "drawdown": -27.1,
-        "peNow": 15.153131,
+        "peNow": 15.295562,
         "peHist": 9.8,
         "peHist3y": 9.4,
         "peHist6y": 9.9,
@@ -87,7 +87,7 @@
         "evHist3y": null,
         "evHist6y": null,
         "evHist10y": null,
-        "impliedGrowth": 6,
+        "impliedGrowth": 7,
         "realistic": true,
         "events": [],
         "governance_note": "Dual-Class-Aktienstruktur (Alphabet-Gruender halten ueberproportionale Stimmrechte)",
@@ -121,7 +121,7 @@
           "pe_vs_sector": 10,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
-          "reverse_dcf": 8.5,
+          "reverse_dcf": 8.4,
           "margin_of_safety": 1
         },
         "projection": {
@@ -272,7 +272,7 @@
         "marketCap": 2965070413824.0,
         "price": 274.2099914550781,
         "drawdown": -3.5,
-        "peNow": 22.203238,
+        "peNow": 22.16734,
         "peHist": 35.0,
         "peHist3y": 35.7,
         "peHist6y": 35.7,
@@ -2352,7 +2352,7 @@
         "marketCap": 285244751872.0,
         "price": 211.3800048828125,
         "drawdown": -5.9,
-        "peNow": 33.49921,
+        "peNow": 34.37073,
         "peHist": 29.2,
         "peHist3y": 31.2,
         "peHist6y": 28.9,
@@ -2362,12 +2362,12 @@
         "evHist3y": null,
         "evHist6y": null,
         "evHist10y": null,
-        "impliedGrowth": 23,
+        "impliedGrowth": 24,
         "realistic": false,
         "events": [],
         "governance_note": null,
         "quality": 3.6,
-        "valuation": 3.6,
+        "valuation": 3.5,
         "dislocation": 5.0,
         "overall": 3.8,
         "status": "Overvalued",
@@ -2392,7 +2392,7 @@
           "piotroski": 8.9
         },
         "valuation_sub": {
-          "pe_vs_hist": 3.5,
+          "pe_vs_hist": 3.1,
           "pe_vs_sector": 6.4,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
@@ -2400,7 +2400,7 @@
           "margin_of_safety": 1
         },
         "projection": {
-          "annual": 4.2,
+          "annual": 4.1,
           "base3": 13,
           "low3": -14,
           "high3": 45,
@@ -3849,7 +3849,7 @@
         "marketCap": 43058335744.0,
         "price": 184.64999389648438,
         "drawdown": -6.0,
-        "peNow": 63.020473,
+        "peNow": 63.67241,
         "peHist": null,
         "peHist3y": null,
         "peHist6y": null,
