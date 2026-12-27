@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T09:26:53.906427Z",
+  "generated": "2026-12-27T09:49:48.746583Z",
   "regions": {
     "US": [
       {
@@ -1052,7 +1052,7 @@
         "marketCap": 653328318464.0,
         "price": 160.16000366210938,
         "drawdown": -13.9,
-        "peNow": 16.194136,
+        "peNow": 16.477365,
         "peHist": 11.7,
         "peHist3y": 12.9,
         "peHist6y": 11.1,
@@ -1062,12 +1062,12 @@
         "evHist3y": null,
         "evHist6y": null,
         "evHist10y": null,
-        "impliedGrowth": 7,
+        "impliedGrowth": 8,
         "realistic": true,
         "events": [],
         "governance_note": null,
         "quality": 5.7,
-        "valuation": 6.0,
+        "valuation": 5.9,
         "dislocation": 5.0,
         "overall": 5.7,
         "status": "Solid",
@@ -1092,19 +1092,19 @@
           "piotroski": null
         },
         "valuation_sub": {
-          "pe_vs_hist": 2.7,
-          "pe_vs_sector": 8.0,
+          "pe_vs_hist": 2.6,
+          "pe_vs_sector": 7.8,
           "ev_vs_hist": null,
           "pfcf_vs_hist": null,
           "reverse_dcf": 10,
           "margin_of_safety": null
         },
         "projection": {
-          "annual": 10.3,
+          "annual": 10.2,
           "base3": 34,
           "low3": 4,
-          "high3": 70,
-          "prob": 48
+          "high3": 69,
+          "prob": 47
         }
       },
       {
@@ -3391,7 +3391,7 @@
         "sector": "Industrials",
         "region": "CH",
         "isFin": false,
-        "marketCap": 126340038656.0,
+        "marketCap": 126305763328.0,
         "price": 70.0999984741211,
         "drawdown": -20.8,
         "peNow": 31.863634,
