@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T10:42:34.172936Z",
+  "generated": "2027-01-02T09:54:20.128843Z",
   "regions": {
     "US": [
       {
@@ -3391,7 +3391,7 @@
         "sector": "Industrials",
         "region": "CH",
         "isFin": false,
-        "marketCap": 127062507520.0,
+        "marketCap": 127042363392.0,
         "price": 70.5199966430664,
         "drawdown": -20.4,
         "peNow": 32.054543,
